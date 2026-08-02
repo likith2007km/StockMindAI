@@ -1,0 +1,61 @@
+.app{
+
+    background:#07111f;
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+.dashboard{
+
+    width:90%;
+
+    margin:70px auto;
+
+}
+
+.dashboard h2{
+
+    margin-bottom:30px;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.stockCard{
+
+    background:#101d33;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.stockCard:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.stockCard p{
+
+    margin-top:20px;
+
+    color:#a6b3c5;
+
+}
